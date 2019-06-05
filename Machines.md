@@ -11,5 +11,3 @@ Ubuntu 18.04.2 LTS
 
 7 disks raid5 for `/home`
 
-MAAS: enabled
-
