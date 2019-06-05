@@ -1,1 +1,0 @@
-![](https://github.com/ai-institute/docs/blob/master/images/stony-brook-university-logo.jpg)
