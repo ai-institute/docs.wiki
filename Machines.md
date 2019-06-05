@@ -7,7 +7,8 @@
 
 Ubuntu 18.04.2 LTS 
 
-1 disk for operating system `/` partition
+1 disk for operating system `/` partition 
+
 7 disks raid5 for `/home`
 
 MAAS: enabled
