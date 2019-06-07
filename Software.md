@@ -20,9 +20,7 @@
 ### How to use slurm
 
 [Quick Tutorial](https://www.brightcomputing.com/blog/bid/174099/slurm-101-basic-slurm-usage-for-linux-clusters)
-
-# ** IMPORTANT: GPU SCHEDULING IS NOT AVAILABLE YET IT WILL BE AVAILABLE SOON **
-
+[Using GPUs](https://slurm.schedmd.com/gres.html)
 
 ### Notes
 To start python virtual environment:
